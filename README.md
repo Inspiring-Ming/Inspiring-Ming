@@ -45,7 +45,7 @@ The controls a bank would want before an agent touches its data. Three MCP serve
 
 Asking an LLM to pull numbers out of long reports gave answers that looked right and often were not. I defined each metric in a knowledge graph (meaning, calculation, source) and had the model fill that instead. Accuracy went from under 10% to 65 to 90%, cost per validated result fell 48 times, and every figure carries its provenance.
 
-**[Design notes](https://inspiring-ming.github.io/portfolio/ontometric.html)** · [Code](https://github.com/Inspiring-Ming/OntoMetric) · [Paper](https://arxiv.org/abs/2512.01289)
+**[Design notes](https://inspiring-ming.github.io/portfolio/ontometric.html)** · [Code](https://github.com/Inspiring-Ming/OntoMetric) · [Paper](https://arxiv.org/abs/2512.01289) · *IEEE ICKG 2026*
 <br>`Knowledge graph` `Prompt design` `LLM evaluation` `Cost per result`
 
 </td>
@@ -117,7 +117,7 @@ The standard Keras tutorial flattens the embedding layer and throws away word or
 
 PhD in Computer Science and Engineering, UNSW (2026), on LLM and knowledge-graph systems that give traceable answers from long documents, with Cognitivo as industry partner. Two years in corporate banking before that. Teaching and research associate at UNSW and the University of Sydney since 2023.
 
-**Published:** [TFSC 2026](https://scholar.google.com/citations?user=1nRQ9twAAAAJ&hl=en) · [IEEE ICWS 2026](https://doi.org/10.1109/ICWS72778.2026.00052) · HICSS-59 · [arXiv 2512.01289](https://arxiv.org/abs/2512.01289) · [*Electronics* 2024](https://doi.org/10.3390/electronics13091719)
+**Published:** [TFSC 2026](https://scholar.google.com/citations?user=1nRQ9twAAAAJ&hl=en) · [IEEE ICWS 2026](https://doi.org/10.1109/ICWS72778.2026.00052) · HICSS-59 · [IEEE ICKG 2026](https://arxiv.org/abs/2512.01289) · [*Electronics* 2024](https://doi.org/10.3390/electronics13091719)
 
 </td>
 </tr>
